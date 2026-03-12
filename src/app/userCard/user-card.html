@@ -1,0 +1,14 @@
+<!-- Child receives `user` and `cardColor` from parent via @Input() -->
+<!-- (click)="onSelect()" → triggers @Output() cardSelected event up to parent -->
+<div class="card" [style.background]="cardColor" (click)="onSelect()">
+    <div class="avatar-row">
+        <img [src]="user.avatar" [alt]="user.name" class="avatar" />
+        <span class="status-dot" [class.online]="user.isOnline"></span>
+    </div>
+    <h3 class="name">{{ user.name }}</h3>
+    <p class="role">{{ user.role }}</p>
+    <span class="badge" [class.online-badge]="user.isOnline">
+        {{ user.isOnline ? 'Online' : 'Offline' }}
+    </span>
+    <button class="select-btn">Select</button>
+</div>

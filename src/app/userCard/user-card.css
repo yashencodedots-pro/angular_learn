@@ -1,0 +1,83 @@
+.card {
+    border-radius: 14px;
+    padding: 24px 20px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    transition: transform 0.2s;
+    border: 1px solid #e8e8e8;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.avatar-row {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.status-dot {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ccc;
+    border: 2px solid #fff;
+}
+
+.status-dot.online {
+    background: #2ecc71;
+}
+
+.name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2d2d2d;
+    margin: 0 0 4px;
+}
+
+.role {
+    font-size: 0.82rem;
+    color: #888;
+    margin: 0 0 12px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background: #eee;
+    color: #999;
+}
+
+.badge.online-badge {
+    background: #d4f5e2;
+    color: #27ae60;
+}
+
+.select-btn {
+    display: block;
+    margin: 12px auto 0;
+    padding: 5px 16px;
+    border: none;
+    border-radius: 20px;
+    background: #4f6ef7;
+    color: #fff;
+    font-size: 0.8rem;
+    cursor: pointer;
+}

@@ -1,0 +1,29 @@
+<!-- PARENT TEMPLATE -->
+<div class="dashboard">
+    <h2 class="title">Team Dashboard</h2>
+    <p class="subtitle">Parent → Child via @Input() &nbsp;|&nbsp; Child → Parent via @Output()</p>
+
+    <div class="cards-row">
+        <!--
+            [user]="..."              → @Input()  — parent sends data DOWN to child
+            [cardColor]="..."         → @Input()  — parent sends color DOWN to child
+            (cardSelected)="..."      → @Output() — child sends selected user UP to parent
+        -->
+        <app-user-card
+            *ngFor="let user of users; let i = index"
+            [user]="user"
+            [cardColor]="cardColors[i]"
+            (cardSelected)="onUserSelected($event)"
+        ></app-user-card>
+    </div>
+
+    <!-- Parent reacts to child event and displays selected user -->
+    <div class="selected-panel" *ngIf="selectedUser">
+        <h3>Selected by child event (@Output)</h3>
+        <img [src]="selectedUser.avatar" [alt]="selectedUser.name" class="selected-avatar" />
+        <p><strong>{{ selectedUser.name }}</strong> — {{ selectedUser.role }}</p>
+        <span class="badge" [class.online-badge]="selectedUser.isOnline">
+            {{ selectedUser.isOnline ? 'Online' : 'Offline' }}
+        </span>
+    </div>
+</div>
