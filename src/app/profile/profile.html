@@ -1,0 +1,18 @@
+<!-- Interpolation {{ }} -->
+<h1>Profile Card Builder</h1>
+
+<div class="form-section">
+  <!-- Two-way binding [(ngModel)] -->
+  <input [(ngModel)]="name" placeholder="Enter your name" />
+  <input [(ngModel)]="imageUrl" placeholder="Enter image URL" />
+
+  <!-- Event binding (click) -->
+  <button (click)="increaseLikes()">Like</button>
+</div>
+
+<div class="card">
+  <!-- Property binding [src] -->
+  <img [src]="imageUrl || 'https://placehold.co/120'" [alt]="name" />
+  <h2>{{ name || 'Your Name' }}</h2>
+  <p>❤️ {{ likes }} Likes</p>
+</div>
