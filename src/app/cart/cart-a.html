@@ -1,0 +1,21 @@
+<div class="cart cart-a">
+    <div class="cart-header">
+        <span class="cart-title">🛒 Cart A</span>
+        <span class="instance-badge">Component-level DI — own CartService instance</span>
+        <span class="count-badge">{{ count }} items</span>
+    </div>
+
+    <div class="cart-input">
+        <input [(ngModel)]="newItem" placeholder="Add item..." (keyup.enter)="add()" />
+        <button class="btn-add" (click)="add()">Add</button>
+        <button class="btn-clear" (click)="clear()">Clear</button>
+    </div>
+
+    <ul class="item-list">
+        <li *ngFor="let item of items">
+            {{ item }}
+            <button class="btn-remove" (click)="remove(item)">✕</button>
+        </li>
+        <li *ngIf="items.length === 0" class="empty">No items yet</li>
+    </ul>
+</div>

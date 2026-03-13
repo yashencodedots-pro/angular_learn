@@ -1,0 +1,49 @@
+.demo-wrapper {
+    max-width: 900px;
+    margin: 32px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.demo-label {
+    background: #fefce8;
+    border: 1.5px solid #fde047;
+    border-radius: 10px;
+    padding: 12px 18px;
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.demo-label strong {
+    font-size: 0.95rem;
+    color: #713f12;
+}
+
+.demo-label span {
+    font-size: 0.82rem;
+    color: #92400e;
+}
+
+.demo-label code {
+    background: #fef08a;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.carts-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.vs-divider {
+    align-self: center;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #94a3b8;
+    padding: 0 8px;
+}

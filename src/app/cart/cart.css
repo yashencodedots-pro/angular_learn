@@ -1,0 +1,114 @@
+.cart {
+    width: 320px;
+    border-radius: 14px;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.cart-a { background: #f0f7ff; border: 2px solid #93c5fd; }
+.cart-b { background: #fdf0ff; border: 2px solid #d8b4fe; }
+
+.cart-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.cart-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.instance-badge {
+    font-size: 0.68rem;
+    background: #e2e8f0;
+    color: #475569;
+    padding: 2px 8px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.count-badge {
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: #1e293b;
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+
+.cart-input {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.cart-input input {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    outline: none;
+}
+
+.btn-add {
+    background: #22c55e;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.btn-clear {
+    background: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.item-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.item-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    color: #1e293b;
+}
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.empty {
+    color: #94a3b8;
+    font-style: italic;
+    font-size: 0.82rem;
+    justify-content: center !important;
+}

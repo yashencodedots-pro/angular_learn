@@ -1,0 +1,12 @@
+<div class="demo-wrapper">
+    <div class="demo-label">
+        <strong>Component-Level Dependency Injection</strong>
+        <span>Each cart has <code>providers: [CartService]</code> → two separate instances → adding to Cart A does NOT affect Cart B</span>
+    </div>
+
+    <div class="carts-row">
+        <app-cart-a></app-cart-a>
+        <div class="vs-divider">VS</div>
+        <app-cart-b></app-cart-b>
+    </div>
+</div>
