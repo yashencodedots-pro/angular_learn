@@ -1,0 +1,36 @@
+.stats-bar {
+    max-width: 900px;
+    margin: 0 auto 24px;
+    padding: 14px 20px;
+    background: #f0f7ff;
+    border: 1.5px solid #b3d4ff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.stats-label {
+    font-size: 0.78rem;
+    color: #3366cc;
+    font-weight: 600;
+    flex: 1;
+}
+
+.stats-pills {
+    display: flex;
+    gap: 10px;
+}
+
+.pill {
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.total   { background: #e0e7ff; color: #3730a3; }
+.online  { background: #dcfce7; color: #166534; }
+.offline { background: #fee2e2; color: #991b1b; }

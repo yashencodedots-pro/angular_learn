@@ -1,5 +1,8 @@
 <!-- <app-profile></app-profile> -->
 <!-- <app-todo></app-todo> -->
 
-<!-- Parent → Child communication example -->
+<!-- UserStats and UserDashboard both inject UserService — same singleton instance -->
+<app-user-stats></app-user-stats>
+
+<!-- Parent → Child communication example (data now comes from UserService) -->
 <app-user-dashboard></app-user-dashboard>

@@ -1,9 +1,10 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { UserCard, User } from '../userCard/user-card';
+import { UserService } from '../services/user.service';
 
 // PARENT COMPONENT
-// - Owns the data (users array)
+// - Gets data from UserService via Dependency Injection (no hardcoded array!)
 // - Passes data DOWN to each child <app-user-card> via [property] binding  ← @Input()
 // - Receives events UP from each child via (cardSelected) binding           ← @Output()
 @Component({
@@ -15,33 +16,12 @@ import { UserCard, User } from '../userCard/user-card';
 })
 export class UserDashboard {
 
-    // Parent owns this data — children just display it
-    users: User[] = [
-        {
-            name: 'Alice',
-            role: 'Frontend Dev',
-            avatar: 'https://i.pravatar.cc/150?img=47',
-            isOnline: true
-        },
-        {
-            name: 'Bob',
-            role: 'Backend Dev',
-            avatar: 'https://i.pravatar.cc/150?img=12',
-            isOnline: false
-        },
-        {
-            name: 'Carol',
-            role: 'UI Designer',
-            avatar: 'https://i.pravatar.cc/150?img=32',
-            isOnline: true
-        },
-        {
-            name: 'Dan',
-            role: 'DevOps',
-            avatar: 'https://i.pravatar.cc/150?img=15',
-            isOnline: false
-        }
-    ];
+    // inject(UserService) → Angular's injector finds the singleton and returns it
+    // This is Dependency Injection: we declare WHAT we need, Angular provides it
+    private userService = inject(UserService);
+
+    // Data now comes from the service — NOT hardcoded here
+    users: User[] = this.userService.getAll();
 
     // Parent can also pass different colors per card
     cardColors: string[] = ['#f0f4ff', '#fff8f0', '#f0fff4', '#fdf0ff'];
